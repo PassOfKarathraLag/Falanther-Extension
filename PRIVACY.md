@@ -1,0 +1,2 @@
+# Privacidad
+Falanther analiza las páginas en tu equipo y no envía tus datos a servidores. Solo descarga de GitHub la lista de fraudes (GitHub ve tu dirección IP; puedes apagarla) y, al revisar una imagen, la vuelve a pedir a su sitio. Guarda localmente: ajustes, hash del PIN, listas de sitios, avisos silenciados, contadores diarios y las compras que dejaste en espera (dirección sin parámetros y título). No guarda claves ni números de tarjeta. "Preguntar a alguien" solo copia un texto: tú decides si lo envías. Al desinstalar la extensión se borra todo.

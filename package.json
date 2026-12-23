@@ -1,0 +1,1 @@
+{"name":"falanther-extension","version":"3.1.0","private":true,"type":"module","scripts":{"build":"tsc --noEmit && vite build && vite build -c vite.content.config.ts","test":"vitest run"},"devDependencies":{"@types/chrome":"^0.0.268","typescript":"^5.5.4","vite":"^6.4.1","vitest":"^3.2.4"},"dependencies":{"@contentauth/c2pa-web":"0.17.5"}}

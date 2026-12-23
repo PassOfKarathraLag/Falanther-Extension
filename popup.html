@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="/src/ui.css"><title>Falanther</title><header><img src="assets/logo.webp" alt="Falanther"><span id="stats" class="chip"></span></header>
+<section id="s1"><div class="hero"><img src="assets/mascota-feliz.webp" alt=""><div class="bubble" id="hello"></div></div>
+<div class="tiles"><div class="card"><b id="min">0</b>min hoy</div><div class="card"><b id="warns">0</b>avisos</div><div class="card"><b id="stops">0</b>frenos</div></div>
+<div class="card"><b>Tu semana (minutos)</b><div id="week" class="bars"></div></div><div id="wait"></div></section>
+<section id="s2" hidden><input id="pin" type="password" placeholder="PIN" aria-label="PIN" hidden><p id="fb" role="status"></p>
+<div class="grid"><button id="pause" class="tile"></button><button id="skip" class="tile t2"></button><a class="tile t3" href="verify.html" target="_blank"><b>🔎</b>Revisar imagen</a><a class="tile t4" href="guide.html" target="_blank"><b>🆘</b>Ya caí</a></div><p id="list" class="card"></p></section>
+<section id="s3" hidden><label>🔊 Narrador<input type="checkbox" data-k="narrator"></label><label>🔠 Texto grande<input type="checkbox" data-k="big"></label><label id="ns">🚫 Sin Shorts ni Reels<input type="checkbox" data-k="noShorts"></label><button id="voice">🔊 Probar voz</button><p id="vmsg" role="status"></p><button id="opt">Todos los ajustes</button></section>
+<nav><button data-t="s1" aria-selected="true"><b>🏠</b>Inicio</button><button data-t="s2"><b>🛡️</b>Protección</button><button data-t="s3"><b>⚙️</b>Ajustes</button></nav><script type="module" src="/src/popup.ts"></script>

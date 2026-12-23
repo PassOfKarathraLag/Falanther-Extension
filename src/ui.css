@@ -1,0 +1,32 @@
+@font-face{font-family:Nunito;src:url('/fonts/Nunito-Regular.ttf')}@font-face{font-family:Nunito;font-weight:700 800;src:url('/fonts/Nunito-ExtraBold.ttf')}
+:root{color-scheme:light dark;--ink:#0b1a3a;--bg:#eef5ff;--card:#fff;--blue:#0862c9;--line:#d5e3f8;--ok:#1e8e4e;--warn:#c2410c}
+@media(prefers-color-scheme:dark){:root{--ink:#eef5ff;--bg:#0b1a3a;--card:#14264d;--blue:#1668c7;--line:#2b4173}}
+body{margin:0 auto;padding:18px;min-width:340px;max-width:560px;background:var(--bg);color:var(--ink);font:17px/1.45 Nunito,system-ui}
+img{width:110px;display:block;margin:auto}h1{font-size:26px;text-align:center;margin:8px 0}h2{font-size:18px;margin:20px 0 8px}
+header{display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:20px;padding:8px 16px}header img{margin:0;width:84px}
+.chip{font-weight:800;color:#fff;background:var(--ok);border-radius:99px;padding:6px 14px}.chip.off{background:var(--warn)}
+.card,label{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:12px 16px;box-sizing:border-box}
+label{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:6px 0;font-weight:700}form br{display:none}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.tiles .card{text-align:center;padding:10px 4px;font-size:14px}.tiles b{display:block;font-size:28px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:90px}.bars span{flex:1;text-align:center;font-size:13px}.bars i{display:block;background:var(--blue);border-radius:8px 8px 0 0;min-height:4px}
+button,input,select,textarea{font:inherit;border-radius:16px;box-sizing:border-box;width:100%}
+button,input{min-height:48px;margin:6px 0}
+button{background:var(--blue);color:#fff;border:0;border-bottom:4px solid #0006;font-weight:800;cursor:pointer}button:active{transform:translateY(2px);border-bottom-width:2px}button:disabled{opacity:.5}
+button.quiet{background:var(--card);color:var(--ink);border:2px solid var(--line);border-bottom-width:4px}
+input,select,textarea{background:var(--card);color:inherit;border:2px solid var(--line);padding:6px 12px}
+input[type=checkbox]{width:28px;min-height:28px;accent-color:var(--blue)}input[type=number]{width:110px}a{color:inherit;font-weight:700}
+
+input[type=checkbox]{appearance:none;width:56px;min-height:32px;height:32px;border-radius:99px;background:var(--line);position:relative;padding:0;border:0;cursor:pointer;transition:background .2s}
+input[type=checkbox]::after{content:'';position:absolute;width:26px;height:26px;border-radius:50%;background:#fff;top:3px;left:3px;box-shadow:0 2px 3px #0004;transition:left .25s cubic-bezier(.3,1.6,.5,1)}
+input[type=checkbox]:checked{background:#58cc02}input[type=checkbox]:checked::after{left:27px}
+button{text-transform:uppercase;letter-spacing:.5px}
+.hero{display:flex;align-items:center;gap:12px;background:linear-gradient(160deg,#1cb0f6,#0862c9);color:#fff;border-radius:24px;padding:14px;margin-bottom:10px}
+.hero img{width:92px;margin:0;animation:hop 2.4s ease-in-out infinite}.bubble{background:#fff;color:#0b1a3a;border-radius:18px;padding:10px 14px;font-weight:800;flex:1}
+.tiles .card:nth-child(1){background:#1cb0f6}.tiles .card:nth-child(2){background:#ff9600}.tiles .card:nth-child(3){background:#58cc02}.tiles .card{color:#fff;border:0;border-bottom:5px solid #0003;font-weight:800;text-shadow:0 1px 2px #0005}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:104px;margin:0;border-radius:22px;text-align:center;text-decoration:none;font-weight:800;color:#fff;border:0;border-bottom:5px solid #0004;background:#1cb0f6;text-transform:none;text-shadow:0 1px 2px #0005;box-sizing:border-box;padding:8px}
+.tile b{font-size:32px}.t2{background:#ce82ff}.t3{background:#ff9600}.t4{background:#ff4b4b}
+section{animation:in .3s ease}[hidden]{display:none!important}
+nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--bg);padding:8px 0;border-top:2px solid var(--line)}
+nav button{background:none;color:var(--ink);border:2px solid transparent;border-radius:16px;text-transform:none;margin:0;font-size:14px}nav button b{display:block;font-size:24px}nav button[aria-selected=true]{border-color:#1cb0f6;background:#1cb0f622}
+@keyframes hop{50%{transform:translateY(-6px)}}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

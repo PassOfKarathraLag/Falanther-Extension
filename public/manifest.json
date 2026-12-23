@@ -1,0 +1,61 @@
+{
+ "manifest_version": 3,
+ "name": "Falanther",
+ "version": "3.1.0",
+ "description": "Pausa antes de caer: protege tu atención y evita estafas. Todo local.",
+ "permissions": [
+  "storage",
+  "alarms",
+  "tabs",
+  "downloads",
+  "scripting",
+  "declarativeNetRequest",
+  "contextMenus",
+  "tts",
+  "offscreen"
+ ],
+ "background": {
+  "service_worker": "sw.js",
+  "type": "module"
+ },
+ "content_scripts": [
+  {
+   "matches": [
+    "http://*/*",
+    "https://*/*"
+   ],
+   "js": [
+    "content.js"
+   ],
+   "run_at": "document_start"
+  }
+ ],
+ "action": {
+  "default_popup": "popup.html"
+ },
+ "options_page": "options.html",
+ "web_accessible_resources": [
+  {
+   "resources": [
+    "assets/*.webp",
+    "fonts/*.ttf"
+   ],
+   "matches": [
+    "http://*/*",
+    "https://*/*"
+   ]
+  }
+ ],
+ "icons": {
+  "16": "icons/16.png",
+  "48": "icons/48.png",
+  "128": "icons/128.png"
+ },
+ "host_permissions": [
+  "http://*/*",
+  "https://*/*"
+ ],
+ "content_security_policy": {
+  "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+ }
+}

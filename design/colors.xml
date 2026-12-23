@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="falanther_tinta">#0B1A3A</color>
+    <color name="falanther_azul">#0862C9</color>
+    <color name="falanther_cielo">#27B3FF</color>
+    <color name="falanther_fondo">#EEF5FF</color>
+    <color name="falanther_tarjeta">#FFFFFF</color>
+    <color name="falanther_verde">#1E8E4E</color>
+    <color name="falanther_alerta">#C2410C</color>
+</resources>
